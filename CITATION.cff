@@ -1,0 +1,26 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《通黃檗獨湛和尚書》（日本國文學研究資料館藏 200010256） / Letter from Gaoquan to Dokutan at Ōbaku (National Institute of Japanese Literature, 200010256)",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "historical-work",
+      "title": "通黄檗独湛和尚書",
+      "authors": [
+        {
+          "name": "高泉性潡"
+        }
+      ],
+      "url": "https://kokusho.nijl.ac.jp/biblio/200010256"
+    }
+  ]
+}
