@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《通黃檗獨湛和尚書》（日本國文學研究資料館藏 200010256） / Letter from Gaoquan to Dokutan at Ōbaku (National Institute of Japanese Literature, 200010256)",
+  "title": "《通黃檗獨湛和尚書》(日本國文學研究資料館藏 200010256) / Letter from Gaoquan to Dokutan at Ōbaku (National Institute of Japanese Literature, 200010256)",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -21,6 +21,29 @@
         }
       ],
       "url": "https://kokusho.nijl.ac.jp/biblio/200010256"
+    }
+  ],
+  "keywords": [
+    "書札",
+    "漢文",
+    "黃檗宗",
+    "高泉性潡",
+    "獨湛性瑩",
+    "通黃檗獨湛和尚書",
+    "書寫文化",
+    "Letters",
+    "Literary Chinese",
+    "Ōbaku Zen",
+    "Gaoquan Xingdun",
+    "Dokutan Shōei",
+    "Manuscript Studies"
+  ],
+  "doi": "10.5281/zenodo.25220241",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25220240",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
